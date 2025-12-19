@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iara | Portfolio</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Cormorant+Garamond:wght@400;600&family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet">
+  <!-- Iconos -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-transparent fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3" href="#inicio">Iara</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarNav" aria-controls="navbarNav"
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="#emergencia">Portfolio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#constelacion">Contacto</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <!-- HEADER -->
+  <header id="inicio" class="abyssus d-flex align-items-center">
+  <canvas id="stars"></canvas>
+
+  <div class="content container">
+    <div class="row align-items-center">
+
+      <!-- FOTO -->
+      <div class="col-12 col-lg-5 d-flex justify-content-center mb-4 mb-lg-0">
+        <img src="img/iara.png" alt="Iara" class="iara-img">
+      </div>
+
+      <!-- TEXTO -->
+      <div class="col-12 col-lg-7">
+        <h1 class="title display-1 fw-bold">IARA</h1>
+        <p class="subtitle">
+          Estudiante de desarrollo de software, interesada en el diseño web y la experiencia de usuario.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+  <!-- PORTFOLIO -->
+  <section id="emergencia" class="py-5 text-center text-light position-relative">
+    <div class="container">
+      <h2 class="display-4 fw-bold mb-4"> PORTFOLIO </h2>
+      <p class="lead mb-5">Proyectos que reflejan mi crecimiento en desarrollo web y mi interés por crear experiencias digitales funcionales.</p>
+
+      <div id="projectsCarousel" class="carousel slide" data-bs-ride="false">
+
+      <div class="carousel-inner">
+
+    <!-- SLIDE 1 – DESTACADOS -->
+    <div class="carousel-item active">
+      <div class="row g-5 justify-content-center">
+
+        <!-- ARCOEDU (sin imagen por ahora) -->
+        <div class="col-12 col-md-6 col-lg-5">
+          <a href="https://gorgeous-raindrop-2bca23.netlify.app" target="_blank" rel="noopener noreferrer" class="project-link">
+            <div class="project-card p-4 rounded-4 bg-dark bg-opacity-50">
+              <img src="img/arcoedu.png" class="img-fluid rounded-4 shadow-lg" alt="ArcoEdu">
+              <h4 class="mt-3">ArcoEdu ⭐</h4>
+              <p class="text-secondary">
+                Plataforma educativa inclusiva orientada a personas con distintas
+                discapacidades visuales. Proyecto en evolución hacia aplicación.
+              </p>
+            </div>
+          </a>
+        </div>
+
+        <!-- DIVERAPP (sin imagen por ahora) -->
+        <div class="col-12 col-md-6 col-lg-5">
+          <a href="https://diverapp.netlify.app" target="_blank" rel="noopener noreferrer" class="project-link">
+            <div class="project-card p-4 rounded-4 bg-dark bg-opacity-50">
+              <img src="img/diverapp.png" class="img-fluid rounded-4 shadow-lg" alt="DiverApp">
+              <h4 class="mt-3">DiverApp</h4>
+              <p class="text-secondary">
+                Agenda de eventos inclusivos para facilitar el acceso a actividades
+                culturales y sociales.
+              </p>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SLIDE 2 – CON IMÁGENES -->
+    <div class="carousel-item">
+      <div class="row g-5 justify-content-center">
+
+        <!-- MI BLOG -->
+          <div class="col-12 col-md-6 col-lg-5">
+          <a href="https://blogcatalogo.netlify.app" target="_blank" rel="noopener noreferrer" class="project-link">
+            <div class="project-card p-4 rounded-4 bg-dark bg-opacity-50">
+              <img src="img/blog-preview.png" class="img-fluid rounded-4 shadow-lg" alt="Mi Blog">
+              <h4 class="mt-3">Mi Blog</h4>
+              <p class="text-secondary">
+                Mi primera voz digital, donde aprendí a estructurar ideas y código.
+              </p>
+            </div>
+          </a>
+        </div>
+
+        <!-- PANCHITO -->
+          <div class="col-12 col-md-6 col-lg-5">
+          <a href="https://panchitop.netlify.app" target="_blank" rel="noopener noreferrer" class="project-link">
+            <div class="project-card p-4 rounded-4 bg-dark bg-opacity-50">
+              <img src="img/panchito.png" class="img-fluid rounded-4 shadow-lg" alt="Panchito">
+              <h4 class="mt-3">Panchito</h4>
+              <p class="text-secondary">
+                Proyecto divertido para practicar JavaScript y creatividad.
+              </p>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SLIDE 3 – MIXTO -->
+    <div class="carousel-item">
+      <div class="row g-5 justify-content-center">
+
+        <!-- TU PROPIA AVENTURA -->
+        <div class="col-12 col-md-6 col-lg-5">
+          <a href="https://benevolent-babka-1a188b.netlify.app" target="_blank" rel="noopener noreferrer" class="project-link">
+            <div class="project-card p-4 rounded-4 bg-dark bg-opacity-50">
+              <img src="img/aventura-preview.png" class="img-fluid rounded-4 shadow-lg" alt="Tu propia aventura">
+              <h4 class="mt-3">Tu propia aventura</h4>
+              <p class="text-secondary">
+                Historia interactiva donde el usuario decide el destino.
+              </p>
+            </div>
+          </a>
+        </div>
+
+        <!-- STAR WARS (sin imagen por ahora) -->
+        <div class="col-12 col-md-6 col-lg-5">
+          <a href="https://paginastarwars.netlify.app" target="_blank" rel="noopener noreferrer" class="project-link">
+            <div class="project-card p-4 rounded-4 bg-dark bg-opacity-50">
+              <img src="img/star-wars.png" class="img-fluid rounded-4 shadow-lg" alt="Star Wars">
+              <h4 class="mt-3">Star Wars Page</h4>
+              <p class="text-secondary">
+                Página temática inspirada en Star Wars, enfocada en diseño y maquetado web.
+              </p>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SLIDE 4 – JS -->
+    <div class="carousel-item">
+      <div class="row g-5 justify-content-center">
+
+        <!-- COLOR GAME -->
+        <div class="col-12 col-md-6 col-lg-5">
+          <a href="https://silly-starlight-c766a3.netlify.app" target="_blank" rel="noopener noreferrer" class="project-link">
+            <div class="project-card p-4 rounded-4 bg-dark bg-opacity-50">
+              <img src="img/color_game.png" class="img-fluid rounded-4 shadow-lg" alt="Color Game">
+              <h4 class="mt-3">Color Game</h4>
+              <p class="text-secondary">
+                Juego interactivo para practicar lógica, eventos y DOM.
+              </p>
+            </div>
+          </a>
+        </div>
+
+        <!-- TODO LIST -->
+        <div class="col-12 col-md-6 col-lg-5">
+          <a href="https://cozy-sunflower-ed900a.netlify.app" target="_blank" rel="noopener noreferrer" class="project-link">
+            <div class="project-card p-4 rounded-4 bg-dark bg-opacity-50">
+              <img src="img/todo_list.png" class="img-fluid rounded-4 shadow-lg" alt="To-Do List">
+              <h4 class="mt-3">To-Do List</h4>
+              <p class="text-secondary">
+                Aplicación de tareas para practicar JavaScript.
+              </p>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SLIDE 5 – JS -->
+    <div class="carousel-item">
+      <div class="row g-5 justify-content-center">
+
+        <!-- TU RECLAMO -->
+        <div class="col-12 col-md-6 col-lg-5">
+          <a href="https://github.com/CarooLopezz/tuReclamo" target="_blank" rel="noopener noreferrer" class="project-link">
+            <div class="project-card p-4 rounded-4 bg-dark bg-opacity-50">
+              <img src="img/tu-reclamo.png" class="img-fluid rounded-4 shadow-lg" alt="Tu Reclamo">
+              <h4 class="mt-3">Tu Reclamo</h4>
+              <p class="text-secondary">
+                app de reclamos municipales. Proyecto colaborativo con backend en desarrollo.
+              </p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CONTROLES -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#projectsCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#projectsCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+
+    </div>
+  </section>
+
+  <!-- CONSTELACIÓN -->
+  <section id="constelacion" class="py-5 text-center text-light position-relative overflow-hidden">
+    <div class="container position-relative" style="z-index: 2;">
+      <h2 class="display-5 fw-bold mb-5"> Trabajemos juntxs! </h2>
+      <p class="lead mb-5">conocimientos y conexiones.</p>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="project-card p-3 rounded-4 shadow-lg bg-dark bg-opacity-50">
+            <h5>Habilidades</h5>
+            <p class="text-secondary">HTML • CSS • JavaScript • Python • Node.js • MySQL</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="project-card p-3 rounded-4 shadow-lg bg-dark bg-opacity-50">
+            <h5>Redes</h5>
+            <div class="d-flex justify-content-center gap-3 fs-3">
+              <a href="https://www.instagram.com/iara_yb/?hl=es" target="_blank" rel="noopener noreferrer" class="text-light">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="https://wa.me/542612442158" target="_blank" rel="noopener noreferrer" class="text-light">
+                <i class="bi bi-whatsapp"></i>
+              </a>
+              <a href="https://www.linkedin.com/in/iara-yanela-fernandez-becerra" target="_blank" rel="noopener noreferrer" class="text-light">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://github.com/iariis" target="_blank" rel="noopener noreferrer" class="text-light">
+                <i class="bi bi-github"></i>
+              </a>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-3 text-center text-light small">
+    <p>© 2025 Iara — Desarrollo web y experiencias digitales </p>
+  </footer>
+
+  <!-- JS Bootstrap -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/stars.js"></script>
+</body>
+</html>
